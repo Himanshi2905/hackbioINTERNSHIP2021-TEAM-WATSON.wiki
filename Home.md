@@ -1,5 +1,5 @@
 hackbioINTERNSHIP2021
-image
+![](ttps://www.bing.com/images/search?view=detailV2&ccid=mDfvHaLH&id=6C182D0843B3E73C4CD96E8A45CA4DDE11DF5399&thid=OIP.mDfvHaLHXQ9tYZVkf-duswHaHa&mediaurl=https%3a%2f%2fd1fdloi71mui9)
 
 Hi! WE ARE TEAM WATSON
 
@@ -7,7 +7,8 @@ We are a group of 20 enthusiastic science students being a part of hackbiointern
 
 Contributors: Malavika Saji,Himanshi kundu,Somoshri Banerji,Christianah Oki,Mojeed Adebayo,Parth Khurana,,Bhoopesh V,Ezekiel Oluwafemi,Malami Aishatu Muhammad ,Augustine,Saran D,Korede Adekanye,Joanne Osuchukwu,Mahalakshmi R, Josiah Aminu Peter,Olagbayin Awoyenjesu
 
-languages: php,java,javascipt,python,jupyternotebook,perl,R,C++ image
+languages: php,java,javascipt,python,jupyternotebook,perl,R,C++ 
+![](https://www.bing.com/images/search?view=detailV2&ccid=dniiNVal&id=4B53BF7D71C9242F0A3D29CF02ED68549A6AEAAF&thid=OIP.dniiNValcZe8pptvLkGJNQHaF5&mediaurl=https%3a%2f%2fwww.pngjoy.com%2fpngm%2f380%2f7029425_languages-icon-programming-languages-icons-png-png-download.png&exph=700&expw=880&q=programming+languages+icon&simid=608052238347799226&FORM=IRPRST&ck=ABC48F44AD83E9A227F38D3D7F400F21&selectedIndex=1&ajaxhist=0&ajaxserp=0)
 
 Task 0:
 
